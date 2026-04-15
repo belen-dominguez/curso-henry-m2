@@ -7,21 +7,17 @@ dependencies = [
     # ── Google Generative AI (Gemini / Vertex AI unified SDK) ──────────────────
     "google-genai>=1.15.0",
     "google-cloud-aiplatform>=1.97.0",
-
     # ── LangChain core + Vertex AI integration ─────────────────────────────────
     "langchain>=0.3.0",
     "langchain-core>=0.3.0",
     "langchain-google-vertexai>=2.0.0",
     "langchain-community>=0.3.0",
     "langchain-text-splitters>=0.3.0",
-
     # ── LangGraph para agentes ─────────────────────────────────────────────────
     "langgraph>=0.2.0",
-
     # ── RAG: vector stores + embeddings ───────────────────────────────────────
     "chromadb>=0.5.0",
     "langchain-chroma>=0.1.0",
-
     # ── Utilidades ─────────────────────────────────────────────────────────────
     "python-dotenv>=1.0.1",
     "pydantic>=2.10.0",
@@ -30,6 +26,7 @@ dependencies = [
     "pandas>=2.0.0",
     "pypdf>=4.0.0",
     "rich>=13.0.0",
+    "gcloud>=0.18.3",
 ]
 
 [build-system]
