@@ -169,7 +169,7 @@ check(
 )
 
 # ── 6. GCS bucket accesible ──────────────────────────────────────
-bucket_name = "mlops-practices-wb-cap2-end_to_end"
+bucket_name = "bucket-henry-m2"
 try:
     result = subprocess.run(
         ["gcloud", "storage", "ls", f"gs://{bucket_name}/"],

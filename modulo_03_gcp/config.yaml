@@ -10,20 +10,20 @@
 model:
   name: gemini-2.5-flash-lite
   location: us-central1
-  thinking_budget: 0      # 0 = desactivado (soportado en flash-lite y flash)
+  thinking_budget: 0 # 0 = desactivado (soportado en flash-lite y flash)
   temperature: 0.3
   max_output_tokens: 5000
 
 # ── Modelo de embeddings ──────────────────────────────────────────
 embedding:
-  model: text-embedding-004   # Modelo estable de Vertex AI
+  model: text-embedding-004 # Modelo estable de Vertex AI
   dimension: 768
 
 # ── Configuración RAG ─────────────────────────────────────────────
 rag:
   # GCS — bucket existente del proyecto
-  bucket: mlops-practices-wb-cap2-end_to_end
-  bucket_prefix: modulo_03_rag/
+  bucket: bucket-henry-m2
+  bucket_prefix: modulo_03_rag/clear
 
   # ChromaDB — persistencia local
   chroma_path: data/chroma_db
